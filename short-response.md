@@ -18,7 +18,7 @@ The table below stores data for a library's checkout system. Identify every norm
 **Your answer:**
 
 ---
-
+- This table is completly redundant. The first rule being atomicity, in the genres column there are multiple values in one row when its supposed to be only one single indivisible value. The second rule it breaks is primary key dependency, each non key column row depend on the primary key but in this table the patron_name depends on the patron_id and the book_title depends on the book_id. The third rule it breaks is the dependancy rule. author_name is determined by the book_id therefore, the author_id is unneccessary and can be moved to another table. To fix this we could divide them into four distinct tables. A checkout table that is linked to each table which references each table using their id. A genres table to handle the multiple values in one row, building the many to many relationship between books and genres. A books table that keeps who checks the books out independent. And finally, a patrons table that stores users info once which eliminates the task of having to update the address many different times if it was to be changed.
 ## Question 2
 
 Explain the difference between one-to-many relationships and many-to-many relationships by providing a real world example of each. Then describe how each is represented in a relational database. Use the term "association/bridge" table in your response.
@@ -26,6 +26,8 @@ Explain the difference between one-to-many relationships and many-to-many relati
 **Your answer:**
 
 ---
+- A one to many relationship is where one table can have multiple instances of another table while that second table only has one instance of the first table. For example, one team may have multiple players but those players only play for one time.
+- A many to many relationship is where two tables have multiple instances of each other. For example
 
 ## Question 3
 
